@@ -5,7 +5,9 @@
 </p>
 
 <p align="center">
-  <img src="img/readme-banner.png" width="100%" alt="Banner do projeto Algoritmo e Realidade">
+  <a href="https://algoritmoerealidade.netlify.app/">
+    <img src="img/readme-banner.png" width="100%" alt="Acessar o projeto Algoritmo e Realidade">
+  </a>
 </p>
 
 ## Sobre
