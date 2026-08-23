@@ -1,0 +1,223 @@
+@media (max-width: 960px) {
+  .main-nav {
+    position: fixed;
+    inset: 79px 0 auto;
+    display: grid;
+    align-content: start;
+    justify-content: stretch;
+    gap: 0;
+    padding: 18px 20px 28px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    transform: translateY(-130%);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s;
+  }
+  .main-nav.open {
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+  }
+  .main-nav a {
+    padding: 16px 10px;
+    border-bottom: 1px solid var(--line);
+    font-size: 1.05rem;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+  .header-inner {
+    grid-template-columns: 1fr auto;
+  }
+  .header-actions {
+    grid-column: 2;
+  }
+  .main-nav {
+    grid-column: auto;
+  }
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+  .hero-layout > * {
+    min-width: 0;
+  }
+  .hero-visual {
+    min-height: 320px;
+  }
+  .orbit-one {
+    width: 300px;
+    height: 300px;
+  }
+  .orbit-two {
+    width: 220px;
+    height: 220px;
+  }
+  .feature-grid,
+  .law-grid {
+    grid-template-columns: 1fr;
+  }
+  .law-card {
+    min-height: 300px;
+  }
+  .split-layout,
+  .about-layout,
+  .quiz-layout {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .quiz-copy {
+    position: static;
+  }
+  .reference-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 680px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+  .container {
+    width: calc(100% - 28px);
+  }
+  .section {
+    padding: 68px 0;
+  }
+  .header-inner {
+    display: flex;
+    min-height: 70px;
+    gap: 8px;
+  }
+  .brand {
+    min-width: 0;
+  }
+  .brand img {
+    width: 142px;
+  }
+  .header-actions {
+    margin-left: auto;
+  }
+  .main-nav {
+    inset: 71px 0 auto;
+  }
+  .theme-toggle {
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .menu-toggle {
+    min-height: 40px;
+    min-width: 40px;
+    padding: 0 10px;
+  }
+  .menu-toggle span:last-child {
+    display: none;
+  }
+  .hero {
+    padding: 64px 0;
+    min-height: auto;
+  }
+  .hero-layout,
+  .hero-copy {
+    min-width: 0;
+  }
+  .hero-copy {
+    width: 100%;
+  }
+  .hero h1 {
+    max-width: 100%;
+    font-size: clamp(2.35rem, 10.6vw, 3.2rem);
+    overflow-wrap: anywhere;
+  }
+  .hero-lead {
+    font-size: 1rem;
+  }
+  .hero-visual {
+    min-height: 280px;
+  }
+  .orbit-one {
+    width: 260px;
+    height: 260px;
+  }
+  .orbit-two {
+    width: 190px;
+    height: 190px;
+  }
+  .hero-actions {
+    display: grid;
+  }
+  .button {
+    width: 100%;
+  }
+  .section-heading {
+    margin-bottom: 34px;
+  }
+  .feature-card,
+  .law-card,
+  .quiz-card {
+    padding: 24px;
+  }
+  .transition-banner {
+    padding: 24px;
+  }
+  .safety-grid {
+    grid-template-columns: 1fr;
+  }
+  .safety-card {
+    padding: 20px;
+  }
+  .reference-links {
+    grid-template-columns: 1fr;
+  }
+  .quiz-facts {
+    justify-content: space-between;
+  }
+  .quiz-controls .button {
+    width: auto;
+  }
+  .result-columns {
+    grid-template-columns: 1fr;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+  }
+  .back-to-top {
+    right: 14px;
+    bottom: 14px;
+  }
+  .about-copy {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 680px) {
+  .hero-visual {
+    padding: 8px;
+    min-height: 0;
+  }
+  .hero-visual figcaption {
+    display: none;
+  }
+}
+@media (max-width: 390px) {
+  .brand img {
+    width: 134px;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .feature-card,
+  .law-card,
+  .quiz-card {
+    border-radius: 17px;
+  }
+  .quiz-facts {
+    gap: 12px;
+  }
+  .quiz-facts strong {
+    font-size: 1.2rem;
+  }
+}

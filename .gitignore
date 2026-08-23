@@ -1,0 +1,17 @@
+node_modules/
+coverage/
+.cache/
+.parcel-cache/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.code-workspace
+*-check.png
+*-check.jpeg

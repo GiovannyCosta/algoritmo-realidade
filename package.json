@@ -1,0 +1,15 @@
+{
+  "name": "algoritmo-e-realidade",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check js/main.js && node --check js/module/tema.js && node --check js/module/menu.js && node --check js/module/animacoes.js && node --check js/module/quiz-data.js && node --check js/module/quiz.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.9.6"
+  }
+}

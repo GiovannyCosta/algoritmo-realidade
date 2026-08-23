@@ -1,0 +1,438 @@
+﻿<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Algoritmo e Realidade: educação sobre privacidade, direitos e segurança digital para jovens, famílias e educadores."
+    />
+    <meta name="theme-color" content="#101010" />
+    <title>Algoritmo e Realidade | Cidadania digital</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      try {
+        const s = localStorage.getItem('algoritmo-realidade-theme');
+        const p = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = s || p;
+      } catch (_) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header" id="inicio">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="Algoritmo e Realidade, página inicial"
+          ><img src="img/logo-algoritmo-realidade.svg" alt="" width="240" height="48"
+        /></a>
+        <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+          <a href="#mundo-digital">Mundo digital</a><a href="#direitos">Seus direitos</a
+          ><a href="#seguranca">Segurança</a><a href="#quiz">Quiz</a><a href="#sobre">Sobre</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Ativar tema claro"
+            aria-pressed="false"
+          >
+            <span class="theme-toggle-icon" aria-hidden="true"></span
+            ><span class="sr-only theme-toggle-text">Alternar tema</span></button
+          ><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+            <span class="menu-lines" aria-hidden="true"></span><span>Menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero section-grid" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Projeto de Extensão — 2025</p>
+            <h1 id="hero-title">
+              Você sabe o que acontece com seus dados quando entra na internet?
+            </h1>
+            <p class="hero-lead">
+              Cada busca, cadastro, foto e permissão pode deixar um rastro. Entender esse caminho
+              ajuda você a fazer escolhas mais seguras e a exigir seus direitos.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#mundo-digital">Seguir pelo rastro</a
+              ><a class="button button-secondary" href="#quiz">Avaliar meus hábitos</a>
+            </div>
+          </div>
+          <figure class="hero-visual reveal">
+            <img
+              src="img/banner-theme.jpeg"
+              alt="Jovem usando um celular enquanto outras crianças brincam ao fundo"
+            />
+            <figcaption>Entre a tela e o mundo ao redor, cada escolha digital importa.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="section" id="mundo-digital" aria-labelledby="rastros-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">01 · Perceba</p>
+            <h2 id="rastros-title">Sua vida digital deixa rastros</h2>
+            <p>
+              Dados pessoais não são apenas nome e CPF. Uma localização, uma foto, um identificador
+              do aparelho e até seus hábitos podem ajudar a identificar você.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <span class="card-number">01</span>
+              <div class="icon-tile" aria-hidden="true">◎</div>
+              <h3>O que você informa</h3>
+              <p>
+                Cadastros, fotos, escola, telefone, data de nascimento e comentários publicados.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="card-number">02</span>
+              <div class="icon-tile" aria-hidden="true">⌁</div>
+              <h3>O que o uso revela</h3>
+              <p>
+                Cliques, buscas, localização, tempo de uso e preferências também contam uma
+                história.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="card-number">03</span>
+              <div class="icon-tile" aria-hidden="true">◈</div>
+              <h3>Quem pode acessar</h3>
+              <p>
+                Aplicativos e plataformas usam dados conforme suas finalidades e permissões. Por
+                isso, vale revisar antes de aceitar.
+              </p>
+            </article>
+          </div>
+          <aside class="transition-banner reveal">
+            <p>
+              Uma informação compartilhada pode sair do contexto original.
+              <strong>Mas quem protege crianças e adolescentes nesse ambiente?</strong>
+            </p>
+          </aside>
+        </div>
+      </section>
+      <section class="section section-accent" aria-labelledby="protecao-title">
+        <div class="container split-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">02 · Entenda</p>
+            <h2 id="protecao-title">Proteção digital também é direito</h2>
+            <p>
+              Crianças e adolescentes são pessoas em desenvolvimento e devem receber proteção
+              integral. No ambiente digital, isso envolve família, sociedade, Estado e também os
+              serviços tecnológicos.
+            </p>
+          </div>
+          <div class="principles-list reveal">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>Melhor interesse</h3>
+                <p>Decisões sobre dados de jovens devem priorizar seu bem-estar e seus direitos.</p>
+              </div>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>Informação compreensível</h3>
+                <p>A proteção começa quando regras e riscos são explicados de forma clara.</p>
+              </div>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>Responsabilidade compartilhada</h3>
+                <p>Segurança não pode depender apenas de quem está diante da tela.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="direitos" aria-labelledby="direitos-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">03 · Conheça</p>
+            <h2 id="direitos-title">Conheça seus direitos no mundo digital</h2>
+            <p>
+              Três leis ajudam a compreender a proteção integral, os deveres no ambiente digital e o
+              uso responsável de dados pessoais.
+            </p>
+          </div>
+          <div class="law-grid">
+            <article class="law-card reveal">
+              <div class="law-meta"><span>Lei 8.069/1990</span><span>Proteção integral</span></div>
+              <h3>Estatuto da Criança e do Adolescente — ECA</h3>
+              <p>
+                Reconhece crianças e adolescentes como sujeitos de direitos e garante, com
+                prioridade, vida, saúde, educação, dignidade, respeito, liberdade e convivência
+                familiar e comunitária.
+              </p>
+              <a
+                class="text-link"
+                href="https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ler ECA completo <span aria-hidden="true">↗</span></a
+              >
+            </article>
+            <article class="law-card reveal">
+              <div class="law-meta"><span>Lei 15.211/2025</span><span>Ambiente digital</span></div>
+              <h3>Estatuto Digital da Criança e do Adolescente</h3>
+              <p>
+                Estabelece proteção para o uso de produtos e serviços digitais por jovens. Prevê
+                deveres de prevenção, segurança, privacidade, supervisão parental e resposta a
+                conteúdos nocivos.
+              </p>
+              <a
+                class="text-link"
+                href="https://legis.senado.gov.br/norma/41465823"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Conhecer a legislação <span aria-hidden="true">↗</span></a
+              >
+            </article>
+            <article class="law-card reveal">
+              <div class="law-meta"><span>Lei 13.709/2018</span><span>Dados pessoais</span></div>
+              <h3>Lei Geral de Proteção de Dados — LGPD</h3>
+              <p>
+                Define regras para o tratamento de dados e garante direitos como acesso, correção e
+                informação. Para jovens, qualquer tratamento deve observar especialmente o melhor
+                interesse.
+              </p>
+              <a
+                class="text-link"
+                href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ler LGPD completa <span aria-hidden="true">↗</span></a
+              >
+            </article>
+          </div>
+          <p class="legal-note">
+            Conteúdo educativo em linguagem simplificada. Para consulta jurídica, leia os textos
+            oficiais nos links acima.
+          </p>
+        </div>
+      </section>
+      <section class="section section-grid" id="seguranca" aria-labelledby="seguranca-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">04 · Aplique</p>
+            <h2 id="seguranca-title">
+              Conhecer seus direitos é o primeiro passo. Saber aplicá-los é o próximo.
+            </h2>
+            <p>Algumas escolhas reduzem riscos sem exigir conhecimento técnico avançado.</p>
+          </div>
+          <div class="safety-grid">
+            <article class="safety-card reveal">
+              <span aria-hidden="true">#</span>
+              <div>
+                <h3>Fortaleça o acesso</h3>
+                <p>Use senhas longas e diferentes e ative a verificação em duas etapas.</p>
+              </div>
+            </article>
+            <article class="safety-card reveal">
+              <span aria-hidden="true">?</span>
+              <div>
+                <h3>Pare antes de clicar</h3>
+                <p>Desconfie de urgência, prêmio fácil e pedidos inesperados de código ou senha.</p>
+              </div>
+            </article>
+            <article class="safety-card reveal">
+              <span aria-hidden="true">○</span>
+              <div>
+                <h3>Revise sua exposição</h3>
+                <p>Confira público, localização, marcações e quem pode falar com você.</p>
+              </div>
+            </article>
+            <article class="safety-card reveal">
+              <span aria-hidden="true">✓</span>
+              <div>
+                <h3>Controle permissões</h3>
+                <p>Autorize câmera, microfone e contatos apenas quando forem necessários.</p>
+              </div>
+            </article>
+            <article class="safety-card reveal">
+              <span aria-hidden="true">!</span>
+              <div>
+                <h3>Peça ajuda cedo</h3>
+                <p>
+                  Bloqueie, guarde evidências e converse com uma pessoa de confiança diante de
+                  ameaça ou abuso.
+                </p>
+              </div>
+            </article>
+            <article class="safety-card reveal">
+              <span aria-hidden="true">↻</span>
+              <div>
+                <h3>Atualize e recupere</h3>
+                <p>
+                  Mantenha dispositivos atualizados e configure meios seguros de recuperação da
+                  conta.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section quiz-section" id="quiz" aria-labelledby="quiz-title">
+        <div class="container quiz-layout">
+          <div class="quiz-copy reveal">
+            <p class="eyebrow">05 · Reflita</p>
+            <h2 id="quiz-title">E você? Como estão seus hábitos digitais?</h2>
+            <p>
+              Responda a 12 situações do cotidiano. Não há coleta de respostas, cadastro nem
+              diagnóstico: o resultado é uma orientação educativa.
+            </p>
+            <ul class="quiz-facts" aria-label="Informações do quiz">
+              <li><strong>12</strong> situações</li>
+              <li><strong>5</strong> áreas avaliadas</li>
+              <li><strong>≈ 4 min</strong> para concluir</li>
+            </ul>
+          </div>
+          <div class="quiz-card reveal">
+            <div id="quiz-start" class="quiz-start">
+              <span class="quiz-badge">Diagnóstico educativo</span>
+              <h3>Descubra onde você já se protege e o que pode melhorar.</h3>
+              <p>Escolha a alternativa mais próxima do que você realmente faria.</p>
+              <button class="button button-primary" id="start-quiz" type="button">
+                Começar quiz
+              </button>
+            </div>
+            <form id="digital-habits-quiz" class="hidden" novalidate>
+              <div class="quiz-progress-row">
+                <span id="quiz-step">Pergunta 1 de 12</span><span id="quiz-percent">8%</span>
+              </div>
+              <div class="progress-track" aria-hidden="true"><span id="quiz-progress"></span></div>
+              <fieldset id="quiz-question" class="quiz-question"></fieldset>
+              <p class="quiz-error hidden" id="quiz-error" role="alert">
+                Escolha uma alternativa para continuar.
+              </p>
+              <div class="quiz-controls">
+                <button class="button button-secondary" id="quiz-back" type="button">Voltar</button
+                ><button class="button button-primary" id="quiz-next" type="submit">
+                  Continuar
+                </button>
+              </div>
+            </form>
+            <section id="quiz-results" class="quiz-results hidden" aria-live="polite" tabindex="-1">
+              <p class="eyebrow">Seu resultado</p>
+              <div class="score-ring" id="score-ring">
+                <strong id="result-score">0</strong><span>/100</span>
+              </div>
+              <h3 id="result-title"></h3>
+              <p id="result-message"></p>
+              <div class="result-columns">
+                <div>
+                  <h4>Você está indo bem em</h4>
+                  <ul id="result-strengths"></ul>
+                </div>
+                <div>
+                  <h4>Você pode melhorar em</h4>
+                  <ul id="result-improvements"></ul>
+                </div>
+              </div>
+              <div class="recommendation-box">
+                <h4>Próximos passos</h4>
+                <ul id="result-recommendations"></ul>
+              </div>
+              <button class="button button-primary" id="restart-quiz" type="button">
+                Refazer quiz
+              </button>
+            </section>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="sobre" aria-labelledby="sobre-title">
+        <div class="container about-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Sobre o projeto</p>
+            <h2 id="sobre-title">Educação para escolhas digitais mais conscientes</h2>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              Algoritmo e Realidade é um Projeto de Extensão — 2025 sobre uso de redes sociais por
+              menores e segurança de dados. A proposta aproxima direitos, riscos e atitudes práticas
+              de jovens, famílias e educadores.
+            </p>
+            <p>
+              O conteúdo tem finalidade educativa e não substitui orientação jurídica, psicológica
+              ou atendimento de emergência.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="references section" id="referencias" aria-labelledby="referencias-title">
+        <div class="container">
+          <div class="section-heading compact reveal">
+            <p class="eyebrow">Fontes consultadas</p>
+            <h2 id="referencias-title">Para continuar aprendendo</h2>
+            <p>Legislação e orientações utilizadas na elaboração deste conteúdo e do quiz.</p>
+          </div>
+          <div class="reference-links reveal">
+            <a
+              href="https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"
+              target="_blank"
+              rel="noopener noreferrer"
+              >ECA · Planalto <span aria-hidden="true">↗</span></a
+            ><a
+              href="https://legis.senado.gov.br/norma/41465823"
+              target="_blank"
+              rel="noopener noreferrer"
+              >ECA Digital · Senado <span aria-hidden="true">↗</span></a
+            ><a
+              href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LGPD · Planalto <span aria-hidden="true">↗</span></a
+            ><a href="https://cartilha.cert.br/" target="_blank" rel="noopener noreferrer"
+              >Cartilha · CERT.br <span aria-hidden="true">↗</span></a
+            ><a
+              href="https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Materiais · ANPD <span aria-hidden="true">↗</span></a
+            ><a href="https://new.safernet.org.br/" target="_blank" rel="noopener noreferrer"
+              >Cidadania digital · SaferNet <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img
+            src="img/logo-algoritmo-realidade.svg"
+            alt="Algoritmo e Realidade"
+            width="240"
+            height="48"
+          />
+          <p>Um projeto educativo sobre cidadania, privacidade e proteção no ambiente digital.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <a href="#mundo-digital">Mundo digital</a><a href="#direitos">Seus direitos</a
+          ><a href="#seguranca">Segurança</a><a href="#quiz">Quiz</a>
+        </div>
+        <div>
+          <h2>Projeto</h2>
+          <a href="#sobre">Sobre</a><a href="#referencias">Referências</a>
+          <p>Projeto de Extensão — 2025</p>
+          <p>ADS251N-01ZL</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2025 Algoritmo e Realidade. Conteúdo educativo.</p>
+        <p><strong>Desenvolvido por</strong> Nelson S · Giovanny R · Edilson L · Eduardo</p>
+      </div>
+    </footer>
+    <button class="back-to-top" type="button" aria-label="Voltar ao topo">↑</button>
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
